@@ -71,7 +71,7 @@ const card = g => {
 };
 const draw = () => {
   const q = $('q').value.trim().toLowerCase(), s = $('sort').value;
-  const list = GAMES.filter(g => (tag === ALL || (g.tags || []).includes(tag)) && `${g.zh} ${g.en} ${g.publisher || ''}`.toLowerCase().includes(q));
+  const list = GAMES.filter(g => (tag === ALL || (g.tags || []).includes(tag)) && `${g.zh} ${g.en} ${g.publisher || ''} ${g.also || ''}`.toLowerCase().includes(q));
   if (s === 'new') list.sort((a, b) => (b.added || '').localeCompare(a.added || '')); else list.sort((a, b) => a[s].localeCompare(b[s], s === 'zh' ? 'zh-CN' : 'en'));
   $('tags').innerHTML = tags.map(t => `<button type="button" aria-pressed="${t === tag}" data-t="${esc(t)}">${esc(t)}</button>`).join('');
   $('grid').innerHTML = list.map(card).join(''); $('none').hidden = !!list.length;

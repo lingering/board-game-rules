@@ -6,6 +6,7 @@
    cover     a picture in covers/ (square works best) ; leave '' for a plain printed cover
    players   [fewest, most], or leave out
    by        the translator, if it isn't you
+   also      extra words the search should find
    time, age, pages, tags   optional                                                   */
 const GAMES = [
   {
@@ -19,6 +20,18 @@ const GAMES = [
     pdf: 'https://rule.zhibinai.cn/games/orloj.html', cover: 'covers/orloj-rooster.svg',
     players: [1, 4], time: '60–120 分钟', by: '陈斌华',
     tags: ['单人模式', '外部链接'], publisher: 'Perro Loko Games', added: '2026-12-17'
+  },
+  {
+    zh: '原初觉醒：核心规则', en: 'Primal: The Awakening',
+    pdf: 'rules/primal/04-core-rules.pdf', cover: 'covers/primal-core.svg',
+    players: [1, 4], pages: 124,
+    tags: ['中英对照', '单人模式', '含机译'], publisher: 'Reggie Games', added: '2026-12-17'
+  },
+  {
+    zh: '原初觉醒与传奇：全套 17 册', en: 'Primal: The Awakening + Legends',
+    pdf: 'rules/primal/index.html', cover: 'covers/primal-set.svg',
+    tags: ['扩展', '含机译'], publisher: 'Reggie Games', added: '2026-12-17',
+    also: '风暴之声 烈焰之声 大地之声 常见问题与勘误 荒野之心 浩劫山脉 羽翼 羽毛 寒冰 剧毒 毒液 噩梦 梦魇 沃尔提亚 冰封荒原 尼兹玛拉加 日落平原 水晶洞窟 洪泛荒野 无尽沼泽 戈尔达克斯 雷霆山脉 FAQ Heart of the Wild Mount Havoc Feather Ice Venom Nightmare Biome'
   },
   {
     zh: '亚历山大大图书馆', en: 'The Great Library',
