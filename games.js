@@ -2,11 +2,29 @@
    Every game on the shelf. To add one, copy a { ... } block, edit it, and put it first.
 
    zh, en    names shown under the picture
-   pdf       the file in rules/ ; leave '' to show the card as "coming soon"
+   pdf       the file in rules/ (a .pdf or a .html page) ; leave '' to show the card as "coming soon"
    cover     a picture in covers/ (square works best) ; leave '' for a plain printed cover
    players   [fewest, most], or leave out
    time, age, pages, tags   optional                                                   */
 const GAMES = [
+  {
+    zh: '亚历山大大图书馆', en: 'The Great Library',
+    pdf: 'rules/the-great-library.pdf', cover: 'covers/the-great-library.svg',
+    players: [1, 4], pages: 24,
+    tags: ['中英对照', '工人放置'], publisher: 'Eagle-Gryphon Games', added: '2026-12-17'
+  },
+  {
+    zh: '达尔文的旅程：火地岛', en: "Darwin's Journey: Fireland",
+    pdf: 'rules/darwins-journey-fireland.pdf', cover: 'covers/darwins-journey-fireland.svg',
+    players: [1, 4], pages: 15,
+    tags: ['中英对照', '扩展', '单人模式'], publisher: 'ThunderGryph Games', added: '2026-12-17'
+  },
+  {
+    zh: '达尔文的旅程：大洋洲', en: "Darwin's Journey: Oceania",
+    pdf: 'rules/darwins-journey-oceania.html', cover: 'covers/darwins-journey-oceania.svg',
+    players: [1, 4],
+    tags: ['扩展', '单人模式'], publisher: 'ThunderGryph Games', added: '2026-12-17'
+  },
   {
     zh: '布拉格天文钟', en: 'Orloj: The Prague Astronomical Clock',
     pdf: 'rules/orloj.pdf', cover: 'covers/orloj.svg',

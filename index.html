@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Board Game Rules Books</title>
-<meta name="description" content="桌游规则书中文译本书架。点击图片或名称，打开 PDF 规则书。">
+<meta name="description" content="桌游规则书中文译本书架。点击图片或名称，打开规则书。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap">
 <style>
@@ -64,7 +64,7 @@ const ALL = '全部'; let tag = ALL;
 const tags = [ALL, ...new Set(GAMES.flatMap(g => g.tags || []))];
 const card = g => {
   const meta = [g.players && (g.players[0] === g.players[1] ? g.players[0] : g.players.join('–')) + ' 人', g.time, g.age && g.age.replace('+', ' 岁以上')].filter(Boolean).join(' · ');
-  const body = `<span class="pic">${g.cover ? `<img src="${esc(g.cover)}" alt="" loading="lazy">` : `<span class="plain">${esc(g.zh)}</span>`}</span><div class="txt"><h2>${esc(g.zh)}</h2><span class="en" lang="en">${esc(g.en)}</span>${meta ? `<span class="meta">${esc(meta)}</span>` : ''}<span class="tags">${(g.tags || []).map(t => `<i>${esc(t)}</i>`).join('')}</span><span class="go">${g.pdf ? '打开规则书' : '即将上架'}${g.pages ? `<small>PDF，${+g.pages} 页</small>` : ''}</span></div>`;
+  const body = `<span class="pic">${g.cover ? `<img src="${esc(g.cover)}" alt="" loading="lazy">` : `<span class="plain">${esc(g.zh)}</span>`}</span><div class="txt"><h2>${esc(g.zh)}</h2><span class="en" lang="en">${esc(g.en)}</span>${meta ? `<span class="meta">${esc(meta)}</span>` : ''}<span class="tags">${(g.tags || []).map(t => `<i>${esc(t)}</i>`).join('')}</span><span class="go">${g.pdf ? '打开规则书' : '即将上架'}${g.pdf ? `<small>${/\.html?$/i.test(g.pdf) ? '网页版' : 'PDF'}${g.pages ? `，${+g.pages} 页` : ''}</small>` : ''}</span></div>`;
   return `<li>${g.pdf ? `<a class="item" href="${esc(g.pdf)}" target="_blank" rel="noopener">${body}</a>` : `<div class="item soon">${body}</div>`}</li>`;
 };
 const draw = () => {
