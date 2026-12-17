@@ -2,11 +2,24 @@
    Every game on the shelf. To add one, copy a { ... } block, edit it, and put it first.
 
    zh, en    names shown under the picture
-   pdf       the file in rules/ (a .pdf or a .html page) ; leave '' to show the card as "coming soon"
+   pdf       the file in rules/ (a .pdf or a .html page), or a full https:// link to another site ; leave '' to show the card as "coming soon"
    cover     a picture in covers/ (square works best) ; leave '' for a plain printed cover
    players   [fewest, most], or leave out
+   by        the translator, if it isn't you
    time, age, pages, tags   optional                                                   */
 const GAMES = [
+  {
+    zh: '地下酒吧', en: 'Speakeasy',
+    pdf: 'https://rule.zhibinai.cn/games/speakeasy.html#目录', cover: 'covers/speakeasy.svg',
+    players: [1, 4], time: '每人约 45 分钟', by: '陈斌华',
+    tags: ['工人放置', '单人模式', '外部链接'], publisher: 'Eagle-Gryphon Games', added: '2026-12-17'
+  },
+  {
+    zh: '奥洛伊：布拉格天文钟', en: 'Orloj: The Prague Astronomical Clock',
+    pdf: 'https://rule.zhibinai.cn/games/orloj.html', cover: 'covers/orloj-rooster.svg',
+    players: [1, 4], time: '60–120 分钟', by: '陈斌华',
+    tags: ['单人模式', '外部链接'], publisher: 'Perro Loko Games', added: '2026-12-17'
+  },
   {
     zh: '亚历山大大图书馆', en: 'The Great Library',
     pdf: 'rules/the-great-library.pdf', cover: 'covers/the-great-library.svg',

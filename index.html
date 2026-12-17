@@ -55,16 +55,17 @@ footer{background:var(--ink);color:#f3e7e2;font-size:14px;padding:22px 0}footer 
   <ul id="grid"></ul>
   <p id="none" hidden>没有找到这款游戏。换个名字试试，中文英文都可以。</p>
 </main>
-<footer><div class="in"><p>本站译文为非官方中文译本，仅供玩家查阅规则。游戏名称、图示与原版规则的权利归各自的出版社与作者所有。</p></div></footer>
+<footer><div class="in"><p>本站译文为非官方中文译本，仅供玩家查阅规则。游戏名称、图示与原版规则的权利归各自的出版社与作者所有。标有网址的卡片会打开其他网站，规则由该网站提供。</p></div></footer>
 <script src="games.js"></script>
 <script>
 {
 const $ = id => document.getElementById(id), esc = v => String(v ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const ALL = '全部'; let tag = ALL;
 const tags = [ALL, ...new Set(GAMES.flatMap(g => g.tags || []))];
+const kind = u => /^https?:/i.test(u) ? new URL(u).hostname + ' ↗' : /\.html?$/i.test(u) ? '网页版' : 'PDF';
 const card = g => {
-  const meta = [g.players && (g.players[0] === g.players[1] ? g.players[0] : g.players.join('–')) + ' 人', g.time, g.age && g.age.replace('+', ' 岁以上')].filter(Boolean).join(' · ');
-  const body = `<span class="pic">${g.cover ? `<img src="${esc(g.cover)}" alt="" loading="lazy">` : `<span class="plain">${esc(g.zh)}</span>`}</span><div class="txt"><h2>${esc(g.zh)}</h2><span class="en" lang="en">${esc(g.en)}</span>${meta ? `<span class="meta">${esc(meta)}</span>` : ''}<span class="tags">${(g.tags || []).map(t => `<i>${esc(t)}</i>`).join('')}</span><span class="go">${g.pdf ? '打开规则书' : '即将上架'}${g.pdf ? `<small>${/\.html?$/i.test(g.pdf) ? '网页版' : 'PDF'}${g.pages ? `，${+g.pages} 页` : ''}</small>` : ''}</span></div>`;
+  const meta = [g.players && (g.players[0] === g.players[1] ? g.players[0] : g.players.join('–')) + ' 人', g.time, g.age && g.age.replace('+', ' 岁以上'), g.by && '译者 ' + g.by].filter(Boolean).join(' · ');
+  const body = `<span class="pic">${g.cover ? `<img src="${esc(g.cover)}" alt="" loading="lazy">` : `<span class="plain">${esc(g.zh)}</span>`}</span><div class="txt"><h2>${esc(g.zh)}</h2><span class="en" lang="en">${esc(g.en)}</span>${meta ? `<span class="meta">${esc(meta)}</span>` : ''}<span class="tags">${(g.tags || []).map(t => `<i>${esc(t)}</i>`).join('')}</span><span class="go">${g.pdf ? '打开规则书' : '即将上架'}${g.pdf ? `<small>${esc(kind(g.pdf))}${g.pages ? `，${+g.pages} 页` : ''}</small>` : ''}</span></div>`;
   return `<li>${g.pdf ? `<a class="item" href="${esc(g.pdf)}" target="_blank" rel="noopener">${body}</a>` : `<div class="item soon">${body}</div>`}</li>`;
 };
 const draw = () => {
