@@ -56,7 +56,8 @@ footer{background:var(--ink);color:#f3e7e2;font-size:14px;padding:22px 0}footer 
   <p id="none" hidden>没有找到这款游戏。换个名字试试，中文英文都可以。</p>
 </main>
 <footer><div class="in"><p>本站译文为非官方中文译本，仅供玩家查阅规则。游戏名称、图示与原版规则的权利归各自的出版社与作者所有。标有网址的卡片会打开其他网站，规则由该网站提供。</p></div></footer>
-<script src="games.js"></script>
+<!-- The number after ? changes every minute, so a refresh always gets the newest list, not the browser's saved copy. -->
+<script>document.write('<script src="games.js?' + Math.floor(Date.now() / 60000) + '"><\/script>')</script>
 <script>
 {
 const $ = id => document.getElementById(id), esc = v => String(v ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
