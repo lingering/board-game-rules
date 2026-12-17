@@ -10,6 +10,12 @@
    time, age, pages, tags   optional                                                   */
 const GAMES = [
   {
+    zh: '伽利略·伽利莱', en: 'Galileo Galilei',
+    pdf: 'rules/galileo-galilei.html', cover: 'covers/galileo-galilei.svg',
+    players: [1, 4],
+    tags: ['单人模式'], publisher: 'Pink Troubadour', added: '2026-12-17'
+  },
+  {
     zh: '地下酒吧', en: 'Speakeasy',
     pdf: 'https://rule.zhibinai.cn/games/speakeasy.html#目录', cover: 'covers/speakeasy.svg',
     players: [1, 4], time: '每人约 45 分钟', by: '陈斌华',
