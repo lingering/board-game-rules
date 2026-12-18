@@ -10,6 +10,30 @@
    time, age, pages, tags   optional                                                   */
 const GAMES = [
   {
+    zh: '钻探者', en: 'Drillers',
+    pdf: 'rules/drillers.pdf', cover: 'covers/drillers.svg',
+    players: [1, 4], pages: 20,
+    tags: ['中英对照', '单人模式'], publisher: 'Czech Games Edition', added: '2026-12-18'
+  },
+  {
+    zh: '姬路城：贸易', en: 'The White Castle: Bōeki',
+    pdf: 'rules/the-white-castle-boeki.pdf', cover: 'covers/the-white-castle-boeki.svg',
+    players: [1, 4], pages: 8, also: '白城堡 Boeki 贸易扩展',
+    tags: ['中英对照', '扩展', '单人模式'], publisher: 'Devir', added: '2026-12-18'
+  },
+  {
+    zh: '阿纳克遗迹：惊喜货运', en: 'Lost Ruins of Arnak: Surprise Shipment',
+    pdf: 'rules/lost-ruins-of-arnak-surprise-shipment.pdf', cover: 'covers/lost-ruins-of-arnak-surprise-shipment.svg',
+    players: [1, 4], pages: 8, also: 'Arnak',
+    tags: ['中英对照', '扩展'], publisher: 'Czech Games Edition', added: '2026-12-18'
+  },
+  {
+    zh: '伽利略的真理', en: "Galileo's Truth",
+    pdf: 'rules/galileos-truth.pdf', cover: 'covers/galileos-truth.svg',
+    players: [1, 4], pages: 8, also: 'Kovray 视频 试玩版',
+    tags: ['视频整理'], added: '2026-12-18'
+  },
+  {
     zh: '爱丽丝女王', en: 'Queen Alice',
     pdf: 'rules/queen-alice.pdf', cover: 'covers/queen-alice.svg',
     players: [2, 4], pages: 18,
