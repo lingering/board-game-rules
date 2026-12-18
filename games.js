@@ -10,6 +10,12 @@
    time, age, pages, tags   optional                                                   */
 const GAMES = [
   {
+    zh: '爱丽丝女王', en: 'Queen Alice',
+    pdf: 'rules/queen-alice.pdf', cover: 'covers/queen-alice.svg',
+    players: [2, 4], pages: 18,
+    tags: ['中英对照', '规则草案'], publisher: 'Combo Games', added: '2026-12-18'
+  },
+  {
     zh: '伽利略·伽利莱', en: 'Galileo Galilei',
     pdf: 'rules/galileo-galilei.html', cover: 'covers/galileo-galilei.svg',
     players: [1, 4],
