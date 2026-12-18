@@ -10,6 +10,36 @@
    time, age, pages, tags   optional                                                   */
 const GAMES = [
   {
+    zh: '天国：拯救 桌游版', en: 'Kingdom Come: Deliverance – The Board Game',
+    pdf: 'rules/kingdom-come-deliverance.pdf', cover: 'covers/kingdom-come-deliverance.svg?v=3',
+    players: [1, 4], pages: 52, also: '天国拯救 KCD 波希米亚',
+    tags: ['中英对照', '单人模式'], publisher: 'Czech Games Edition', added: '2026-12-18'
+  },
+  {
+    zh: '奋进：深海', en: 'Endeavor: Deep Sea',
+    pdf: 'rules/endeavor-deep-sea.pdf', cover: 'covers/endeavor-deep-sea.svg?v=3',
+    players: [1, 4], pages: 16, also: '奋进深海 海洋',
+    tags: ['中英对照', '单人模式'], publisher: 'Burnt Island Games / Grand Gamers Guild', added: '2026-12-18'
+  },
+  {
+    zh: '零下六十度', en: 'Sixty Below',
+    pdf: 'rules/sixty-below.pdf', cover: 'covers/sixty-below.svg?v=3',
+    players: [1, 4], pages: 24, also: '-60° 南极',
+    tags: ['中英对照', '单人模式'], publisher: 'Nanox Games', added: '2026-12-18'
+  },
+  {
+    zh: '熵', en: 'Entropy',
+    pdf: 'rules/entropy.pdf', cover: 'covers/entropy.svg?v=3',
+    players: [1, 4], pages: 16, also: '宇宙 星系',
+    tags: ['中英对照', '单人模式'], publisher: 'Board&Dice', added: '2026-12-18'
+  },
+  {
+    zh: '卡尔·林奈', en: 'Carl von Linné',
+    pdf: 'rules/carl-von-linne.pdf', cover: 'covers/carl-von-linne.svg?v=3',
+    players: [1, 4], pages: 36, also: 'Linne Linnaeus 卡尔林奈 植物',
+    tags: ['中英对照', '单人模式'], publisher: 'Pink Troubadour', added: '2026-12-18'
+  },
+  {
     zh: '钻探者', en: 'Drillers',
     pdf: 'rules/drillers.pdf', cover: 'covers/drillers.svg?v=2',
     players: [1, 4], pages: 20,
